@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "categories": [
+    {
+      "id": "relogios",
+      "title": {
+        "pt": "Relógios",
+        "en": "Watches",
+        "es": "Relojes"
+      },
+      "file": "relogios.json",
+      "version": "2026-12-28.1307",
+      "count": 624
+    }
+  ]
+}
