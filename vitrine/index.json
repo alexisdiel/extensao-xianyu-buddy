@@ -21,6 +21,86 @@
       "file": "relogios.json",
       "version": "2026-12-29.1420",
       "count": 890
+    },
+    {
+      "id": "tenis",
+      "kind": "fashion",
+      "title": {
+        "pt": "Tênis",
+        "en": "Sneakers",
+        "es": "Zapatillas"
+      },
+      "words": [
+        "tênis",
+        "tenis",
+        "sneaker",
+        "shoes",
+        "zapatilla",
+        "球鞋",
+        "运动鞋",
+        "跑鞋"
+      ],
+      "file": "tenis.json",
+      "version": "2026-12-29.1425",
+      "count": 327
+    },
+    {
+      "id": "roupas",
+      "kind": "fashion",
+      "title": {
+        "pt": "Roupas",
+        "en": "Clothing",
+        "es": "Ropa"
+      },
+      "words": [
+        "roupa",
+        "jaqueta",
+        "casaco",
+        "moletom",
+        "camisa",
+        "clothing",
+        "clothes",
+        "jacket",
+        "hoodie",
+        "ropa",
+        "chaqueta",
+        "外套",
+        "衣服",
+        "冲锋衣",
+        "羽绒服"
+      ],
+      "file": "roupas.json",
+      "version": "2026-12-29.1425",
+      "count": 138
+    },
+    {
+      "id": "eletronicos",
+      "kind": "electronics",
+      "title": {
+        "pt": "Eletrônicos",
+        "en": "Electronics",
+        "es": "Electrónica"
+      },
+      "words": [
+        "eletrônico",
+        "eletronico",
+        "celular",
+        "câmera",
+        "camera",
+        "fone",
+        "electronics",
+        "phone",
+        "electrónica",
+        "cámara",
+        "auriculares",
+        "手机",
+        "相机",
+        "耳机",
+        "数码"
+      ],
+      "file": "eletronicos.json",
+      "version": "2026-12-29.1425",
+      "count": 388
     }
   ],
   "supporters": {
