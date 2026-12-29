@@ -31,6 +31,8 @@
         "es": "Zapatillas"
       },
       "words": [
+        "nike",
+        "耐克",
         "tênis",
         "tenis",
         "sneaker",
@@ -41,7 +43,7 @@
         "跑鞋"
       ],
       "file": "tenis.json",
-      "version": "2026-12-29.1425",
+      "version": "2026-12-29.1436",
       "count": 327
     },
     {
