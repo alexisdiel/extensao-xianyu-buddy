@@ -3,14 +3,28 @@
   "categories": [
     {
       "id": "relogios",
+      "kind": "watch",
       "title": {
         "pt": "Relógios",
         "en": "Watches",
         "es": "Relojes"
       },
+      "words": [
+        "relógio",
+        "relogio",
+        "reloj",
+        "watch",
+        "手表",
+        "腕表",
+        "机械表"
+      ],
       "file": "relogios.json",
-      "version": "2026-12-28.1649",
-      "count": 895
+      "version": "2026-12-29.1150",
+      "count": 890
     }
-  ]
+  ],
+  "supporters": {
+    "months": 6,
+    "left": 19
+  }
 }
