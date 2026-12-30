@@ -28,8 +28,8 @@
         "浪琴"
       ],
       "file": "relogios.json",
-      "version": "2026-12-29.1717",
-      "count": 889
+      "version": "2026-12-30.1307",
+      "count": 977
     },
     {
       "id": "tenis",
@@ -83,8 +83,8 @@
         "air force"
       ],
       "file": "tenis.json",
-      "version": "2026-12-29.1436",
-      "count": 327
+      "version": "2026-12-30.1249",
+      "count": 298
     },
     {
       "id": "roupas",
@@ -132,8 +132,8 @@
         "ralph lauren"
       ],
       "file": "roupas.json",
-      "version": "2026-12-29.1425",
-      "count": 138
+      "version": "2026-12-30.1301",
+      "count": 285
     },
     {
       "id": "eletronicos",
@@ -184,7 +184,7 @@
         "bose"
       ],
       "file": "eletronicos.json",
-      "version": "2026-12-29.1425",
+      "version": "2026-12-30.1236",
       "count": 388
     }
   ],
