@@ -190,6 +190,19 @@
   ],
   "supporters": {
     "months": 4,
-    "left": 10
+    "left": 2,
+    "lots": [
+      {
+        "months": 4,
+        "size": 20,
+        "taken": 18
+      },
+      {
+        "months": 3,
+        "size": 15,
+        "taken": 0
+      }
+    ],
+    "after": 2
   }
 }
